@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "episodes": [
+    {
+      "date": "2026年11月29日",
+      "topics": [
+        {
+          "title": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
+          "keywords": [
+            "AI代理人",
+            "企業管理自動化",
+            "財務自動化",
+            "營運效率",
+            "智能助理"
+          ],
+          "innovationPoint": "創新點：一家瑞士新創公司反常識地提出讓AI代理人全面接管企業的日常行政與財務管理，將複雜的營運流程自動化到「自動駕駛」等級，顛覆傳統對人工處理的依賴，大幅提升中小企業的效率與經營模式。"
+        }
+      ]
+    },
     {
       "date": "2026年11月28日",
       "topics": [
@@ -206,22 +222,6 @@
             "信任"
           ],
           "innovationPoint": "創新點：這款穿戴裝置反常識地將生理數據（驗證心跳）融入社群網路，創造了獨特的身份驗證與互動模式，徹底顛覆了傳統社群平台僅依賴數位身份的驗證邏輯，為信任與連結開闢新路徑。"
-        }
-      ]
-    },
-    {
-      "date": "2026年11月13日",
-      "topics": [
-        {
-          "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
-          "keywords": [
-            "訂閱經濟",
-            "反制策略",
-            "個人開發",
-            "硬體軟體整合",
-            "消費者主權"
-          ],
-          "innovationPoint": "創新點：一位個人開發者反常識地為一台僅300美元的家用刺繡機，因不滿原廠強制訂閱制，親手打造專屬應用程式，成功擺脫廠商鎖定，顛覆了硬體搭配訂閱服務的商業模式。"
         }
       ]
     }
