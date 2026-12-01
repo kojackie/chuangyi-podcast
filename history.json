@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-01",
   "episodes": [
+    {
+      "date": "2026年12月1日",
+      "topics": [
+        {
+          "title": "As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table",
+          "keywords": [
+            "麻將",
+            "商務社交",
+            "跨文化交流",
+            "服務設計",
+            "反常識"
+          ],
+          "innovationPoint": "創新點：在科技圈以效率著稱的矽谷，企業高階主管們反常識地回歸傳統「麻將桌」作為新興社交與商務聯誼工具，透過遊戲互動建立深度連結，顛覆了嚴肅的傳統商務社交模式。"
+        }
+      ]
+    },
     {
       "date": "2026年11月29日",
       "topics": [
@@ -206,22 +222,6 @@
             "日本創新"
           ],
           "innovationPoint": "創新點：日本企業反常識地將遊戲從休閒娛樂轉化為高效的商務人脈建立工具，透過「玩」來建立深度連結，顛覆了傳統嚴肅的商務社交模式。"
-        }
-      ]
-    },
-    {
-      "date": "2026年11月14日",
-      "topics": [
-        {
-          "title": "This Popular Wearable Now Has Its Own Social Network. Every Account Has a ‘Verified Heartbeat.’",
-          "keywords": [
-            "穿戴裝置",
-            "社群網路",
-            "生理數據",
-            "身份驗證",
-            "信任"
-          ],
-          "innovationPoint": "創新點：這款穿戴裝置反常識地將生理數據（驗證心跳）融入社群網路，創造了獨特的身份驗證與互動模式，徹底顛覆了傳統社群平台僅依賴數位身份的驗證邏輯，為信任與連結開闢新路徑。"
         }
       ]
     }
