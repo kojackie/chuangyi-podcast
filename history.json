@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-02",
   "episodes": [
+    {
+      "date": "2026年12月2日",
+      "topics": [
+        {
+          "title": "AI isn’t replacing your job. It’s turning it into low-paid gig work",
+          "keywords": [
+            "AI",
+            "勞動市場",
+            "專業外包",
+            "零工經濟",
+            "職場轉型"
+          ],
+          "innovationPoint": "創新點：AI普及並沒有取代高階白領，反而將他們的專業知識拆解、降級為低薪的碎片化外包零工，顛覆了AI只會衝擊基層勞動的普遍認知。"
+        }
+      ]
+    },
     {
       "date": "2026年12月1日",
       "topics": [
@@ -206,22 +222,6 @@
             "注意力經濟"
           ],
           "innovationPoint": "創新點：這篇文章反常識地提出「如果AI行銷對你來說很容易，那對所有人來說也一樣容易」，顛覆了普遍認為AI能帶來輕易競爭優勢的看法，強調在AI普及時代，真正的競爭力來自差異化與策略深度，而非單純的工具應用。"
-        }
-      ]
-    },
-    {
-      "date": "2026年11月15日",
-      "topics": [
-        {
-          "title": "Gaming emerges as a new corporate networking tool in Japan",
-          "keywords": [
-            "遊戲化",
-            "企業社交",
-            "商務聯誼",
-            "服務設計",
-            "日本創新"
-          ],
-          "innovationPoint": "創新點：日本企業反常識地將遊戲從休閒娛樂轉化為高效的商務人脈建立工具，透過「玩」來建立深度連結，顛覆了傳統嚴肅的商務社交模式。"
         }
       ]
     }
