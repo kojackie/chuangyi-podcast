@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                          <item>
+                                                                                                                                                                                                                                                            <item>
+    <title>AI沒取代你的工作，它只是把你的專業變成了低薪零工</title>
+    <description><![CDATA[看來AI不只是搶基層飯碗，連醫師跟律師也開始接零工了。  真的嗎？我看報導說，Scale AI旗下的平台Outlier有在招募美國心臟科醫師，時薪開到最高一百八十美元。  這數字聽起來很高，但後面肯定有狀況吧？不然誰願意把專業拆成這樣賣？  沒錯，同一項任務，在菲律賓的塔加洛語工作時薪只給到七點五美元，在坦尚尼亞的斯瓦希里語則是十二點五美元。  這落差也太大了吧，這不就是利用不同地區的經濟落差來壓...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-02.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-02.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Wed, 02 Dec 2026 10:12:45 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-02</guid>
+  </item>
+  <item>
     <title>矽谷高管不喝咖啡改打麻將？顛覆你的商務社交想像！</title>
     <description><![CDATA[唉，你知道嗎？矽谷那群科技菁英，他們現在不跑高爾夫球場，不搞什麼豪華晚宴了，改玩麻將，而且還是在商務社交場合上。你信不信？   玩麻將？等等，這裡我有疑問。那群追求效率、動不動就用數據分析的人，跑去打牌，這也太出乎意料了吧？他們不是最重視時間成本的嗎？   對啊，這就是重點。根據《Rest of World》的報導，灣區的科技人真的開始流行玩麻將。過去大家覺得那是老年人的娛樂，現在卻變成科技圈新的...
 
