@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "episodes": [
+    {
+      "date": "2026年12月9日",
+      "topics": [
+        {
+          "title": "She Was a 10-Year-Old Child Prodigy Working With Celebrities. At 27, a Highly Personal Strategy Grew Her Business to $1M in 4 Months.",
+          "keywords": [
+            "個人化策略",
+            "百萬美元營收",
+            "小型事業",
+            "神童創業",
+            "四個月成長"
+          ],
+          "innovationPoint": "創新點：創辦人不靠規模化行銷，反而把「高度個人化」當成核心成長策略，在 4 個月內把事業做到 100 萬美元營收。"
+        }
+      ]
+    },
     {
       "date": "2026年12月8日",
       "topics": [
@@ -206,22 +222,6 @@
             "零碳排放"
           ],
           "innovationPoint": "創新點：一家新創公司反常識地將傳統工業熱能消耗，轉化為「熱能即服務」（Heat as a Service）的訂閱模式，透過熱能電池取代燃氣鍋爐，不僅實現零碳排放，更顛覆了重工業設備的購買與運營方式，將資本支出轉為營運支出，開創綠色工業服務新典範。"
-        }
-      ]
-    },
-    {
-      "date": "2026年11月23日",
-      "topics": [
-        {
-          "title": "Japan's Ricoh shoots for younger buyers with stripped-down cameras",
-          "keywords": [
-            "減法創新",
-            "產品簡化",
-            "市場區隔",
-            "日本品牌",
-            "傳統產業轉型"
-          ],
-          "innovationPoint": "一家老牌相機製造商反其道而行，透過移除多餘功能推出「精簡版」相機，反而成功打入年輕市場，顛覆了功能越強越好的產品開發思維。"
         }
       ]
     }
