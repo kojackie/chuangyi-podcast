@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                          <item>
+                                                                                                                                                                                                                                                                            <item>
+    <title>海灣國家替AI出考卷，測試懂不懂在地文化</title>
+    <description><![CDATA[問聊天機器人什麼是 majlis，它會答得頭頭是道。再問客人該坐哪裡，它就卡住了。  等等，這裡我有疑問。定義都對了，這算很嚴重的問題嗎？  阿聯的技術創新研究院覺得嚴重。他們一月公布的測試發現，Qwen 和 Llama 都沒辦法完全理解阿聯人怎麼說話。  國際大模型那麼強，還會輸給在地的？我先保留。  你看數字。研究院的小型模型答對 82%，沙烏地的 Allam 答對 77%。  那 Qwen ...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-11.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-11.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Fri, 11 Dec 2026 10:17:39 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-11</guid>
+  </item>
+  <item>
     <title>柯達重啟微縮膠片，用類比科技對抗AI偽造</title>
     <description><![CDATA[一種幾乎被淘汰的東西，連最後一家主要供應商都在2025年退出，柯達卻挑這時候宣布重返生產。  等等，這是在賭一個沒人要的市場嗎？先說清楚是什麼東西。  微縮膠片。把報紙、文件拍成肉眼難辨的縮小影像，存在透明片基上，再用閱讀機放大。  喔，圖書館那種老機器。1990年代線上典藏普及後，不是就衰退了嗎？  對，要找機器、找對膠卷、還得親自到場。但柯達12月8日宣布，2027年起由英國的Genus全球獨...
 
