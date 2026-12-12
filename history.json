@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "episodes": [
+    {
+      "date": "2026年12月12日",
+      "topics": [
+        {
+          "title": "Why dim software factories are the way forward",
+          "keywords": [
+            "微光工廠",
+            "軟體工廠",
+            "Lexus",
+            "品質管理",
+            "人機協作"
+          ],
+          "innovationPoint": "創新點：在追求全自動「無燈工廠」的熱潮中，主張軟體生產應走保留人類參與的「微光工廠」路線，並借鏡汽車業從事後修補轉向製程中把關品質的經驗。"
+        }
+      ]
+    },
     {
       "date": "2026年12月11日",
       "topics": [
@@ -206,22 +222,6 @@
             "內容策展"
           ],
           "innovationPoint": "創新點：一位開發者反其道而行，耗時四年手寫一本完整的Vim教學手冊，顛覆數位時代追求快速、片段資訊的趨勢，證明市場對深度、系統性、從基礎到進階的知識內容仍有強烈需求。"
-        }
-      ]
-    },
-    {
-      "date": "2026年11月26日",
-      "topics": [
-        {
-          "title": "I Paid My Team a Bonus for Doing More — and the Work Got Worse. Here’s What It Taught Me.",
-          "keywords": [
-            "獎勵機制",
-            "績效管理",
-            "反常識",
-            "員工激勵",
-            "管理洞見"
-          ],
-          "innovationPoint": "創新點：一位企業主反常識地發現，提供額外獎金鼓勵員工多做，反而導致工作品質下降，顛覆了傳統獎勵機制總能提升績效的普遍認知。"
         }
       ]
     }
