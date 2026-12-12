@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                              <item>
+    <title>工廠別急著全關燈！豐田教AI的品質課</title>
+    <description><![CDATA[八○年代很多汽車下了生產線，零件還兜不太起來，得再修一輪。當時車廠拚的是產量，有問題最後再補。  聽起來很像現在某些公司用AI的方式，先狂做一堆，出包再說。可是汽車跟軟體能混為一談嗎？  原文就是拿這段來對照。1992年，豐田旗下的Lexus拍廣告，讓一顆鋼珠滾過車身接縫，一路沒有卡住。  所以是最後那關檢查變嚴了？  他們改的是整套生產方式，要求第一次就做對，不必重工。品質做好了，速度反而跟著上...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-12.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-12.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Sat, 12 Dec 2026 10:16:24 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-12</guid>
+  </item>
+  <item>
     <title>海灣國家替AI出考卷，測試懂不懂在地文化</title>
     <description><![CDATA[問聊天機器人什麼是 majlis，它會答得頭頭是道。再問客人該坐哪裡，它就卡住了。  等等，這裡我有疑問。定義都對了，這算很嚴重的問題嗎？  阿聯的技術創新研究院覺得嚴重。他們一月公布的測試發現，Qwen 和 Llama 都沒辦法完全理解阿聯人怎麼說話。  國際大模型那麼強，還會輸給在地的？我先保留。  你看數字。研究院的小型模型答對 82%，沙烏地的 Allam 答對 77%。  那 Qwen ...
 
