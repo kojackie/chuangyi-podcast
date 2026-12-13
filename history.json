@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-13",
   "episodes": [
+    {
+      "date": "2026年12月13日",
+      "topics": [
+        {
+          "title": "We Analyzed 760 AI Search Answers. One Thing Mattered More Than Google Rankings.",
+          "keywords": [
+            "AI搜尋",
+            "Google排名",
+            "品牌能見度",
+            "760則回答",
+            "數位行銷"
+          ],
+          "innovationPoint": "創新點：分析 760 則 AI 搜尋回答後，指出有一項因素比 Google 排名更重要，挑戰「SEO 排第一就會被看見」的直覺。"
+        }
+      ]
+    },
     {
       "date": "2026年12月12日",
       "topics": [
@@ -206,22 +222,6 @@
             "餐飲創新"
           ],
           "innovationPoint": "創新點：香港一家百年老店反常識地顛覆傳統「飲茶」時間，將白天活動的點心服務延伸至夜間，成功透過「時間維度再設計」開拓新客群與消費場景。"
-        }
-      ]
-    },
-    {
-      "date": "2026年11月27日",
-      "topics": [
-        {
-          "title": "Show HN: I wrote an entire Vim manual over 4 years",
-          "keywords": [
-            "深度內容",
-            "知識付費",
-            "小眾市場",
-            "職人精神",
-            "內容策展"
-          ],
-          "innovationPoint": "創新點：一位開發者反其道而行，耗時四年手寫一本完整的Vim教學手冊，顛覆數位時代追求快速、片段資訊的趨勢，證明市場對深度、系統性、從基礎到進階的知識內容仍有強烈需求。"
         }
       ]
     }
