@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                  <item>
+    <title>用AI練習考試反退步？學習的反直覺真相</title>
+    <description><![CDATA[有一群高中生用 AI 練數學，練習成績衝得很高，老師看了應該很開心。結果收掉 AI 一考試，有一組反而輸給沒用過的人。  等等，練習變好、考試變差？會不會只是樣本太小，剛好碰到一班比較弱的？  規模不算小。賓州大學和華頓商學院的團隊，在土耳其一所大型高中做的，將近1,000名學生，以班級為單位隨機分組。  那分成哪幾組？如果比較的條件不一樣，結論我可不敢直接收下。  一組只能看課本和筆記。一組用類...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-14.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-14.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Mon, 14 Dec 2026 10:16:02 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-14</guid>
+  </item>
+  <item>
     <title>Google排第一，AI就會推薦你嗎？</title>
     <description><![CDATA[想像一家店花很久把網頁做到 Google 前面，結果客人看完 AI 整理的答案，就不點進來了。   這不只是想像吧，原文引用 Ahrefs 的研究，Google 的 AI 摘要讓排名前面的內容，點擊少了大約 58%。   所以問題變成，AI 回答問題的時候，到底會引用誰？有家叫 Earned Media 的公司就去查了。   怎麼查的？如果只是隨手問幾題 ChatGPT，我可不買單。   他們分析...
 
