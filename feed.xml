@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                  <item>
+                                                                                                                                                                                                                                                                                    <item>
+    <title>醫師時薪500美元，賣的是自己的AI分身</title>
+    <description><![CDATA[有人做了 2,000 個數位分身去測試，研究者自己的評語是「有點令人失望」。可是這個行業，還是吸引了幾億美元的投資。  等等，這裡我有疑問。分身如果沒比一般 AI 準多少，為什麼還有人願意付錢？  先講案例。藥廠每年要付醫師數十億美元做市場調查，想弄懂醫師為什麼這樣開藥。  這我懂，又貴又難約。醫師的時間本來就值錢。  所以新創公司 Brox 換個做法。先訪問醫師，了解他怎麼取捨，像療效和副作用怎...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-15.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-15.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Tue, 15 Dec 2026 10:18:50 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-15</guid>
+  </item>
+  <item>
     <title>用AI練習考試反退步？學習的反直覺真相</title>
     <description><![CDATA[有一群高中生用 AI 練數學，練習成績衝得很高，老師看了應該很開心。結果收掉 AI 一考試，有一組反而輸給沒用過的人。  等等，練習變好、考試變差？會不會只是樣本太小，剛好碰到一班比較弱的？  規模不算小。賓州大學和華頓商學院的團隊，在土耳其一所大型高中做的，將近1,000名學生，以班級為單位隨機分組。  那分成哪幾組？如果比較的條件不一樣，結論我可不敢直接收下。  一組只能看課本和筆記。一組用類...
 
