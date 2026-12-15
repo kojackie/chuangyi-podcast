@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "episodes": [
+    {
+      "date": "2026年12月15日",
+      "topics": [
+        {
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "keywords": [
+            "AI分身",
+            "醫師",
+            "市場調查",
+            "藥廠",
+            "專業知識授權"
+          ],
+          "innovationPoint": "創新點：藥廠每年砸數十億美元找醫師做市場調查，新創反過來付醫師時薪 500 美元訓練「AI 分身」，讓藥廠改訪問分身，把專業人士的經驗變成可重複授權的資產。"
+        }
+      ]
+    },
     {
       "date": "2026年12月14日",
       "topics": [
@@ -206,22 +222,6 @@
             "反常識"
           ],
           "innovationPoint": "創新點：在科技圈以效率著稱的矽谷，企業高階主管們反常識地回歸傳統「麻將桌」作為新興社交與商務聯誼工具，透過遊戲互動建立深度連結，顛覆了嚴肅的傳統商務社交模式。"
-        }
-      ]
-    },
-    {
-      "date": "2026年11月29日",
-      "topics": [
-        {
-          "title": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
-          "keywords": [
-            "AI代理人",
-            "企業管理自動化",
-            "財務自動化",
-            "營運效率",
-            "智能助理"
-          ],
-          "innovationPoint": "創新點：一家瑞士新創公司反常識地提出讓AI代理人全面接管企業的日常行政與財務管理，將複雜的營運流程自動化到「自動駕駛」等級，顛覆傳統對人工處理的依賴，大幅提升中小企業的效率與經營模式。"
         }
       ]
     }
