@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "episodes": [
+    {
+      "date": "2026年12月17日",
+      "topics": [
+        {
+          "title": "Apple’s iPhone makers are fighting over talent in India",
+          "keywords": [
+            "iPhone供應鏈",
+            "印度製造",
+            "技術人才爭奪",
+            "產線外移",
+            "隱性知識"
+          ],
+          "innovationPoint": "創新點：製造業從中國外移時，資金和政府補助到位了，精密電子的專業人才卻無法一夜養成，iPhone 代工廠在印度得互相搶人，打破「有錢、有政策就能複製產線」的直覺。"
+        }
+      ]
+    },
     {
       "date": "2026年12月16日",
       "topics": [
@@ -206,22 +222,6 @@
             "包材轉型"
           ],
           "innovationPoint": "創新點：傳統產業反常識地跨界將原本用於食品包材的技術，直接降維打擊應用於高門檻的半導體製造，顛覆了深科技只能靠漫長研發的刻板印象。"
-        }
-      ]
-    },
-    {
-      "date": "2026年12月2日",
-      "topics": [
-        {
-          "title": "AI isn’t replacing your job. It’s turning it into low-paid gig work",
-          "keywords": [
-            "AI",
-            "勞動市場",
-            "專業外包",
-            "零工經濟",
-            "職場轉型"
-          ],
-          "innovationPoint": "創新點：AI普及並沒有取代高階白領，反而將他們的專業知識拆解、降級為低薪的碎片化外包零工，顛覆了AI只會衝擊基層勞動的普遍認知。"
         }
       ]
     }
