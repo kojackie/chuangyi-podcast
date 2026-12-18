@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                          <item>
+    <title>80歲不會寫程式，用iPad對話做出智慧產品</title>
+    <description><![CDATA[一位 80 歲的老先生，做過裁縫，自己說不是程式設計師，卻在 iPad 上花了幾個月，靠跟 Claude 對話做出一個網站。  等等，這裡我有疑問。聊天就能做出產品，聽起來很像行銷故事，我先保留。  先講他做了什麼。網站叫 The Wisdom Table，你帶一個真實的問題進去，從 79 位聲音裡挑最多十位同桌回答。  79 位是誰？總不會全是名人吧。  有佛陀、耶穌、馬可·奧理略、漢娜·鄂蘭、...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-18.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-18.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Fri, 18 Dec 2026 10:15:13 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-18</guid>
+  </item>
+  <item>
     <title>砸錢補助也買不到！蘋果代工廠印度搶人</title>
     <description><![CDATA[塔塔是印度數一數二的製造集團，可是剛做 iPhone 的時候卡關了，精度和標準達不到要求。  有錢、有工廠，背後還有政府獎勵，這樣也會卡住？一般人大概以為，設備買齊就能開工了。  背景是蘋果受到美國政治和經濟壓力，想降低對中國的依賴，所以很快擴大在印度生產。  塔塔在2023年同意收購緯創的印度廠，後來又拿下和碩印度 iPhone 廠的多數股權，動作很大。  2024年開始組裝。可是一位塔塔前人資...
 
