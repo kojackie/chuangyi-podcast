@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-19",
   "episodes": [
+    {
+      "date": "2026年12月19日",
+      "topics": [
+        {
+          "title": "Stop Treating a Long Sales Cycle as a Problem. Start Using It to Improve Your Product.",
+          "keywords": [
+            "銷售週期",
+            "B2B銷售",
+            "產品改進",
+            "客戶回饋",
+            "反常識"
+          ],
+          "innovationPoint": "創新點：多數人把漫長的銷售週期視為痛點，這篇文章反過來把它當成免費的產品研發期，從客戶一再猶豫、反覆提問的過程中找出產品該改進的地方。"
+        }
+      ]
+    },
     {
       "date": "2026年12月18日",
       "topics": [
@@ -206,22 +222,6 @@
             "服務創新"
           ],
           "innovationPoint": "創新點：日本傳統餐飲業反常識地利用高速鐵路（新幹線）運送當日新鮮漁獲，將大眾運輸工具轉化為冷鏈物流的高效動脈，顛覆了傳統物流與食材保鮮的時空限制。"
-        }
-      ]
-    },
-    {
-      "date": "2026年12月4日",
-      "topics": [
-        {
-          "title": "Stop Paying the Ad Tax — 5 Ways to Cut Customer Acquisition Cost to Zero",
-          "keywords": [
-            "獲客成本",
-            "零廣告",
-            "口碑行銷",
-            "成長駭客",
-            "客戶裂變"
-          ],
-          "innovationPoint": "創新點：打破「行銷必須付費買廣告」的迷思，透過將顧客轉化為自然流量與裂變節點，實現獲客成本歸零的創新成長策略。"
         }
       ]
     }
