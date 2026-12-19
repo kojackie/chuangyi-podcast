@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                          <item>
+                                                                                                                                                                                                                                                                                            <item>
+    <title>銷售週期太長？別急，它正在幫你改產品</title>
+    <description><![CDATA[有一家叫 Teamflect 的公司，開始賣給大型企業後發現，春天看起來快簽的案子，到了冬天還開著。  這聽起來就是業務沒做好吧？拖那麼久，換成是我，早就想辦法加速了。  作者一開始也這樣想，用更快的回覆、更精簡的提案去催。後來他承認，那是看錯了。  看錯在哪？拖一年，現金流不是很痛嗎？  痛是真的。不過作者說，十二個月的銷售週期，是多數公司少有的一次完整產品檢查。  等等，這裡我有疑問。客戶只是...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-19.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-19.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Sat, 19 Dec 2026 10:17:18 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-19</guid>
+  </item>
+  <item>
     <title>80歲不會寫程式，用iPad對話做出智慧產品</title>
     <description><![CDATA[一位 80 歲的老先生，做過裁縫，自己說不是程式設計師，卻在 iPad 上花了幾個月，靠跟 Claude 對話做出一個網站。  等等，這裡我有疑問。聊天就能做出產品，聽起來很像行銷故事，我先保留。  先講他做了什麼。網站叫 The Wisdom Table，你帶一個真實的問題進去，從 79 位聲音裡挑最多十位同桌回答。  79 位是誰？總不會全是名人吧。  有佛陀、耶穌、馬可·奧理略、漢娜·鄂蘭、...
 
