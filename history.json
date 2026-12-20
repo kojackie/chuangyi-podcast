@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-20",
   "episodes": [
+    {
+      "date": "2026年12月20日",
+      "topics": [
+        {
+          "title": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
+          "keywords": [
+            "一人公司",
+            "ChatGPT",
+            "成長團隊",
+            "角色分工",
+            "小型企業"
+          ],
+          "innovationPoint": "創新點：一人公司不是自己硬扛所有工作，而是把 ChatGPT 拆成十種成長角色並加上一位「經理」統籌，用分工架構取代單打獨鬥。"
+        }
+      ]
+    },
     {
       "date": "2026年12月19日",
       "topics": [
@@ -206,22 +222,6 @@
             "組織文化"
           ],
           "innovationPoint": "創新點：主管會議上沒人爭辯，看似團隊有共識，作者卻視為組織出問題的警訊，翻轉「開會和諧就是好事」的直覺。"
-        }
-      ]
-    },
-    {
-      "date": "2026年12月5日",
-      "topics": [
-        {
-          "title": "Japanese fervor for fresh fish sees sushi speeding to cities on shinkansen",
-          "keywords": [
-            "新幹線",
-            "生鮮物流",
-            "日本創新",
-            "餐飲供應鏈",
-            "服務創新"
-          ],
-          "innovationPoint": "創新點：日本傳統餐飲業反常識地利用高速鐵路（新幹線）運送當日新鮮漁獲，將大眾運輸工具轉化為冷鏈物流的高效動脈，顛覆了傳統物流與食材保鮮的時空限制。"
         }
       ]
     }
