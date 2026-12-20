@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                              <item>
+    <title>一人公司用ChatGPT組出十人成長團隊</title>
+    <description><![CDATA[先從一個很多人遇過的狀況說起。AI 三十秒給你二十個行銷點子，然後呢？  然後剩下的執行工作又丟回你手上。原文作者就是這樣形容的。  所以她換了做法，讓 AI 去管一個團隊。一人公司，拆成十個 AI 員工。  等等，這裡我有疑問。十個員工聽起來很唬人，其實不就是開了十個對話視窗？  差別在有一位統籌。原文裡叫 Eva，是她的 AI 幕僚長，底下協調九位專家。  嗯，Eva 是什麼特別的產品嗎？  ...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-20.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-20.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Sun, 20 Dec 2026 10:17:27 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-20</guid>
+  </item>
+  <item>
     <title>銷售週期太長？別急，它正在幫你改產品</title>
     <description><![CDATA[有一家叫 Teamflect 的公司，開始賣給大型企業後發現，春天看起來快簽的案子，到了冬天還開著。  這聽起來就是業務沒做好吧？拖那麼久，換成是我，早就想辦法加速了。  作者一開始也這樣想，用更快的回覆、更精簡的提案去催。後來他承認，那是看錯了。  看錯在哪？拖一年，現金流不是很痛嗎？  痛是真的。不過作者說，十二個月的銷售週期，是多數公司少有的一次完整產品檢查。  等等，這裡我有疑問。客戶只是...
 
