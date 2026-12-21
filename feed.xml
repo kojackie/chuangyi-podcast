@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                              <item>
+                                                                                                                                                                                                                                                                                                <item>
+    <title>千家企業買單的AI員工培訓平台進軍美國</title>
+    <description><![CDATA[一個學生時代冒出來的點子，現在有超過一千家企業和教育機構在用。可是做員工訓練，這生意聽起來很慢耶。  就是德國的 simpleclub。它用 AI 平台培訓專業人才，最近又從 Mayfair Equity Partners 拿到一千萬歐元。  等等，拿到錢不代表生意好吧？很多公司募得很風光，帳上一直在虧。  這點原文有講，共同創辦人 Alexander Giesecke 說，它已經是一家獲利的公司...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-21.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-21.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Mon, 21 Dec 2026 10:15:20 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-21</guid>
+  </item>
+  <item>
     <title>一人公司用ChatGPT組出十人成長團隊</title>
     <description><![CDATA[先從一個很多人遇過的狀況說起。AI 三十秒給你二十個行銷點子，然後呢？  然後剩下的執行工作又丟回你手上。原文作者就是這樣形容的。  所以她換了做法，讓 AI 去管一個團隊。一人公司，拆成十個 AI 員工。  等等，這裡我有疑問。十個員工聽起來很唬人，其實不就是開了十個對話視窗？  差別在有一位統籌。原文裡叫 Eva，是她的 AI 幕僚長，底下協調九位專家。  嗯，Eva 是什麼特別的產品嗎？  ...
 
