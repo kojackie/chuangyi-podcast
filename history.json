@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "episodes": [
+    {
+      "date": "2026年12月21日",
+      "topics": [
+        {
+          "title": "With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion",
+          "keywords": [
+            "simpleclub",
+            "企業培訓",
+            "技術人才培育",
+            "AI學習平台",
+            "缺工"
+          ],
+          "innovationPoint": "創新點：德國 simpleclub 把 AI 學習平台用在企業的專業人才培訓，累積超過 1,000 家企業客戶，再獲 1,000 萬歐元成長資金拓展美國市場，顯示缺工問題可以從「自己培養人才」切入做成生意。"
+        }
+      ]
+    },
     {
       "date": "2026年12月20日",
       "topics": [
@@ -206,22 +222,6 @@
             "通路創新"
           ],
           "innovationPoint": "創新點：從賣不出去的蔬菜出發，把銷售場景搬進辦公室冰箱，做到年營收近百億日圓並成功上市，翻轉「生鮮一定要靠店面或電商賣」的直覺。"
-        }
-      ]
-    },
-    {
-      "date": "2026年12月7日",
-      "topics": [
-        {
-          "title": "Nobody Argued in My Leadership Meeting. That Was the Warning That Something Was Wrong.",
-          "keywords": [
-            "領導會議",
-            "沉默共識",
-            "建設性衝突",
-            "團隊溝通",
-            "組織文化"
-          ],
-          "innovationPoint": "創新點：主管會議上沒人爭辯，看似團隊有共識，作者卻視為組織出問題的警訊，翻轉「開會和諧就是好事」的直覺。"
         }
       ]
     }
