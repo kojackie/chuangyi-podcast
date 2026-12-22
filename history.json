@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "episodes": [
+    {
+      "date": "2026年12月22日",
+      "topics": [
+        {
+          "title": "Our Christmas Experience Had a Million-Person Waitlist This Season. Here’s How We Turned Demand Into Growth.",
+          "keywords": [
+            "聖誕體驗",
+            "百萬候補名單",
+            "體驗經濟",
+            "需求轉成長",
+            "季節性生意"
+          ],
+          "innovationPoint": "創新點：一個聖誕節體驗活動累積了百萬人候補名單，經營者的課題從「怎麼找客人」變成「怎麼把吃不下的需求轉成長期成長」。"
+        }
+      ]
+    },
     {
       "date": "2026年12月21日",
       "topics": [
@@ -206,22 +222,6 @@
             "四個月成長"
           ],
           "innovationPoint": "創新點：創辦人不靠規模化行銷，反而把「高度個人化」當成核心成長策略，在 4 個月內把事業做到 100 萬美元營收。"
-        }
-      ]
-    },
-    {
-      "date": "2026年12月8日",
-      "topics": [
-        {
-          "title": "從賣不出去的蔬菜到年營收近百億日圓，日本新創KOMPEITO如何靠辦公室冰箱成功上市？",
-          "keywords": [
-            "KOMPEITO",
-            "辦公室冰箱",
-            "蔬菜",
-            "企業福利",
-            "通路創新"
-          ],
-          "innovationPoint": "創新點：從賣不出去的蔬菜出發，把銷售場景搬進辦公室冰箱，做到年營收近百億日圓並成功上市，翻轉「生鮮一定要靠店面或電商賣」的直覺。"
         }
       ]
     }
