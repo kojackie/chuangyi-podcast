@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "episodes": [
+    {
+      "date": "2026年12月23日",
+      "topics": [
+        {
+          "title": "Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract",
+          "keywords": [
+            "Einride",
+            "非稀釋性融資",
+            "客戶合約",
+            "電動貨運",
+            "自駕卡車"
+          ],
+          "innovationPoint": "創新點：瑞典電動自駕貨運公司 Einride 以一份新客戶合約為後盾，取得超過 1,872 萬歐元（約 2,000 萬美元）的非稀釋性資金，不靠出讓股權也能籌到成長銀彈。"
+        }
+      ]
+    },
     {
       "date": "2026年12月22日",
       "topics": [
@@ -206,22 +222,6 @@
             "AI偽造"
           ],
           "innovationPoint": "創新點：在人人追求雲端與數位化的時代，柯達反常識地重啟類比的微縮膠片，把「不能被駭、不能被AI偽造」當成賣點，讓老技術成為資料安全的新答案。"
-        }
-      ]
-    },
-    {
-      "date": "2026年12月9日",
-      "topics": [
-        {
-          "title": "She Was a 10-Year-Old Child Prodigy Working With Celebrities. At 27, a Highly Personal Strategy Grew Her Business to $1M in 4 Months.",
-          "keywords": [
-            "個人化策略",
-            "百萬美元營收",
-            "小型事業",
-            "神童創業",
-            "四個月成長"
-          ],
-          "innovationPoint": "創新點：創辦人不靠規模化行銷，反而把「高度個人化」當成核心成長策略，在 4 個月內把事業做到 100 萬美元營收。"
         }
       ]
     }
