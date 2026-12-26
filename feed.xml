@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                          <item>
+    <title>不賣工時賣成果，印度軟體業改計價</title>
+    <description><![CDATA[靠人力接案的印度軟體業，老本行正在縮水。應用程式維護、基礎設施支援、客服中心，價格都被壓得很緊。  這些以前是很穩的生意吧？客戶的系統每天要顧，派多少人、做多少小時，就收多少錢。  對，可是自動化讓基本維運需要的人力少很多。照工時收費的話，做得越快，帳單反而越薄。  所以他們想改成看成果收費。聽起來漂亮，但等於自己把保底收入拿掉，一般公司哪敢這樣做？  我覺得出乎意料的就是這點。按人頭算錢很安心，...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-26.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-26.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Sat, 26 Dec 2026 10:14:58 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-26</guid>
+  </item>
+  <item>
     <title>做義肢的公司，搶進人形機器人市場</title>
     <description><![CDATA[一家做仿生手的公司，旗艦產品目前大約300人在用。成立好幾年了，這市場聽起來很小，接下來的路要怎麼走？  他們的答案是把手賣給機器人。義大利的BionIT Labs募到670萬歐元，其中一個目標就是打進人形機器人領域。  等等，給人用的義肢，直接裝到機器人身上？聽起來很像募資時為了搭熱潮講的故事。  我懂你的懷疑。可是執行長Giovanni Zappatore的說法是，人跟機器人需要的東西很像，都...
 
