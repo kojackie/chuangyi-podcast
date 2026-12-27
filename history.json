@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-27",
   "episodes": [
+    {
+      "date": "2026年12月27日",
+      "topics": [
+        {
+          "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+          "keywords": [
+            "Wikimile",
+            "維基百科",
+            "實地收集卡牌",
+            "遊戲化",
+            "地方觀光"
+          ],
+          "innovationPoint": "創新點：把人人免費可查的維基百科地點條目變成地圖上的隱藏卡牌，必須親自走到現場才能收集，用「刻意設下門檻」讓免費資訊變得值得追求。"
+        }
+      ]
+    },
     {
       "date": "2026年12月26日",
       "topics": [
@@ -206,22 +222,6 @@
             "認知錯覺"
           ],
           "innovationPoint": "創新點：研究發現用 AI 練習的人考試反而落後 17% 且不自知，挑戰「工具越好用、學得越快」的直覺，重點在於 AI 該怎麼設計進學習流程。"
-        }
-      ]
-    },
-    {
-      "date": "2026年12月13日",
-      "topics": [
-        {
-          "title": "We Analyzed 760 AI Search Answers. One Thing Mattered More Than Google Rankings.",
-          "keywords": [
-            "AI搜尋",
-            "Google排名",
-            "品牌能見度",
-            "760則回答",
-            "數位行銷"
-          ],
-          "innovationPoint": "創新點：分析 760 則 AI 搜尋回答後，指出有一項因素比 Google 排名更重要，挑戰「SEO 排第一就會被看見」的直覺。"
         }
       ]
     }
