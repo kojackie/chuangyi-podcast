@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                                          <item>
+                                                                                                                                                                                                                                                                                                            <item>
+    <title>走到現場才能抽卡，維基百科變尋寶遊戲</title>
+    <description><![CDATA[這個開發者在東京常常走來走去，事後才發現，剛剛路過的地方原來很有故事。這個遺憾後來變成一款遊戲。  你說的是 Wikimile 吧。把維基百科上有座標的條目變成地圖上的卡牌，要走到現場才能收。聽起來像寶可夢那一套。  玩法是有點像。讓我意外的是，維基百科本來就免費，在家躺著都能查，它卻故意讓你多花力氣才拿得到。  等等，這裡我有疑問。一般做產品都想讓使用者越省事越好，你叫人出門走路，不怕大家直接關...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-27.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-27.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Sun, 27 Dec 2026 10:15:02 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-27</guid>
+  </item>
+  <item>
     <title>不賣工時賣成果，印度軟體業改計價</title>
     <description><![CDATA[靠人力接案的印度軟體業，老本行正在縮水。應用程式維護、基礎設施支援、客服中心，價格都被壓得很緊。  這些以前是很穩的生意吧？客戶的系統每天要顧，派多少人、做多少小時，就收多少錢。  對，可是自動化讓基本維運需要的人力少很多。照工時收費的話，做得越快，帳單反而越薄。  所以他們想改成看成果收費。聽起來漂亮，但等於自己把保底收入拿掉，一般公司哪敢這樣做？  我覺得出乎意料的就是這點。按人頭算錢很安心，...
 
