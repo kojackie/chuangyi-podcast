@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                              <item>
+    <title>有點子沒工廠？平台幫你找人做、找人賣</title>
+    <description><![CDATA[有家挪威新創在自己國內募資不太順，大型創投常回說太早期、經常性收入太少。   就是SomebodyMakeIt吧。後來總共募到57萬歐元，超過600萬挪威克朗。   錢來自挪威創新署，還有挪威、芬蘭、瑞典的投資人，連憤怒鳥的Peter Vesterbacka都在裡面。   我好奇的是它做的事。有品牌、有點子的人，可以透過這個AI平台找到人生產、找到店家賣。   等等，媒合工廠的平台聽起來不稀奇啊，...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-28.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-28.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Mon, 28 Dec 2026 10:15:46 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-28</guid>
+  </item>
+  <item>
     <title>走到現場才能抽卡，維基百科變尋寶遊戲</title>
     <description><![CDATA[這個開發者在東京常常走來走去，事後才發現，剛剛路過的地方原來很有故事。這個遺憾後來變成一款遊戲。  你說的是 Wikimile 吧。把維基百科上有座標的條目變成地圖上的卡牌，要走到現場才能收。聽起來像寶可夢那一套。  玩法是有點像。讓我意外的是，維基百科本來就免費，在家躺著都能查，它卻故意讓你多花力氣才拿得到。  等等，這裡我有疑問。一般做產品都想讓使用者越省事越好，你叫人出門走路，不怕大家直接關...
 
