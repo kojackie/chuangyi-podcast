@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-28",
   "episodes": [
+    {
+      "date": "2026年12月28日",
+      "topics": [
+        {
+          "title": "Oslo-based SomebodyMakeIt raises €570K in total funding, backed by Angry Birds’ Peter Vesterbacka",
+          "keywords": [
+            "SomebodyMakeIt",
+            "品牌媒合",
+            "製造夥伴",
+            "銷售通路",
+            "AI 平台"
+          ],
+          "innovationPoint": "創新點：挪威新創用 AI 平台把品牌、生產者與銷售夥伴串在一起，讓「有想法但沒工廠、沒通路」的人也有機會把產品做出來、賣出去。"
+        }
+      ]
+    },
     {
       "date": "2026年12月27日",
       "topics": [
@@ -206,22 +222,6 @@
             "專業知識授權"
           ],
           "innovationPoint": "創新點：藥廠每年砸數十億美元找醫師做市場調查，新創反過來付醫師時薪 500 美元訓練「AI 分身」，讓藥廠改訪問分身，把專業人士的經驗變成可重複授權的資產。"
-        }
-      ]
-    },
-    {
-      "date": "2026年12月14日",
-      "topics": [
-        {
-          "title": "吳恩達：AI聊天機器人對學習糟透了！研究發現：用AI練習，考試反落後17%還不自知 - 數位時代",
-          "keywords": [
-            "AI學習",
-            "吳恩達",
-            "學習成效",
-            "員工培訓",
-            "認知錯覺"
-          ],
-          "innovationPoint": "創新點：研究發現用 AI 練習的人考試反而落後 17% 且不自知，挑戰「工具越好用、學得越快」的直覺，重點在於 AI 該怎麼設計進學習流程。"
         }
       ]
     }
