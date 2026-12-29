@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                                              <item>
+                                                                                                                                                                                                                                                                                                                <item>
+    <title>客人說喜歡不算數：PhonePe的教訓</title>
+    <description><![CDATA[印度支付 App PhonePe 的創辦人，原本以為知道誰會用：電商 Flipkart 的購物者。結果猜錯了。  猜錯客群聽起來很傷。做支付的接上購物平台，付款的人自然就來，這推論很合理啊。  合理，可是真正熱起來的用途，是一般人互相轉帳。個人對個人的付款，重要性遠高過他們原先的預期。  等等，這裡我有疑問。轉帳也是付錢，只是用法不同，有需要講得像大轉彎嗎？  差別在使用情境。購物要等你想買東西才...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-29.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-29.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Tue, 29 Dec 2026 10:15:12 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-29</guid>
+  </item>
+  <item>
     <title>有點子沒工廠？平台幫你找人做、找人賣</title>
     <description><![CDATA[有家挪威新創在自己國內募資不太順，大型創投常回說太早期、經常性收入太少。   就是SomebodyMakeIt吧。後來總共募到57萬歐元，超過600萬挪威克朗。   錢來自挪威創新署，還有挪威、芬蘭、瑞典的投資人，連憤怒鳥的Peter Vesterbacka都在裡面。   我好奇的是它做的事。有品牌、有點子的人，可以透過這個AI平台找到人生產、找到店家賣。   等等，媒合工廠的平台聽起來不稀奇啊，...
 
