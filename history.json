@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "episodes": [
+    {
+      "date": "2026年12月29日",
+      "topics": [
+        {
+          "title": "OPINION: Customers who love you aren’t proof of product-market fit",
+          "keywords": [
+            "PhonePe",
+            "產品市場契合",
+            "個人轉帳",
+            "使用者驗證",
+            "重複使用"
+          ],
+          "innovationPoint": "創新點：印度支付 App PhonePe 的創辦人原以為使用者會是電商 Flipkart 的購物者，結果真正爆紅的用途是一般人互相轉帳，說明顧客喜歡、熱烈回應甚至願意試用，都不等於找到了市場。"
+        }
+      ]
+    },
     {
       "date": "2026年12月28日",
       "topics": [
@@ -206,22 +222,6 @@
             "失誤率"
           ],
           "innovationPoint": "創新點：BCG 研究發現同時使用 4 種以上 AI 工具，生產力反而下降、重大失誤率高出 39%，打破「工具導入越多、效率越高」的直覺。"
-        }
-      ]
-    },
-    {
-      "date": "2026年12月15日",
-      "topics": [
-        {
-          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-          "keywords": [
-            "AI分身",
-            "醫師",
-            "市場調查",
-            "藥廠",
-            "專業知識授權"
-          ],
-          "innovationPoint": "創新點：藥廠每年砸數十億美元找醫師做市場調查，新創反過來付醫師時薪 500 美元訓練「AI 分身」，讓藥廠改訪問分身，把專業人士的經驗變成可重複授權的資產。"
         }
       ]
     }
