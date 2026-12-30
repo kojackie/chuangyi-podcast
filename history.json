@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "episodes": [
+    {
+      "date": "2026年12月30日",
+      "topics": [
+        {
+          "title": "People Are Using AI Agents to Deal With Customer Service. Companies Are Scrambling to Keep Up.",
+          "keywords": [
+            "AI代理",
+            "客服流程",
+            "消費者端AI",
+            "服務設計",
+            "顧客體驗"
+          ],
+          "innovationPoint": "創新點：過去是企業用 AI 擋在客人前面，現在換成消費者派 AI 代理去跟客服打交道，逼得企業重新思考服務流程到底是設計給人，還是也要設計給機器。"
+        }
+      ]
+    },
     {
       "date": "2026年12月29日",
       "topics": [
@@ -206,22 +222,6 @@
             "隱性知識"
           ],
           "innovationPoint": "創新點：製造業從中國外移時，資金和政府補助到位了，精密電子的專業人才卻無法一夜養成，iPhone 代工廠在印度得互相搶人，打破「有錢、有政策就能複製產線」的直覺。"
-        }
-      ]
-    },
-    {
-      "date": "2026年12月16日",
-      "topics": [
-        {
-          "title": "什麼是AI腦力過載？BCG研究：同時用4種以上AI工具生產力反降，重大失誤率高39%",
-          "keywords": [
-            "AI腦力過載",
-            "BCG研究",
-            "工具減量",
-            "生產力下降",
-            "失誤率"
-          ],
-          "innovationPoint": "創新點：BCG 研究發現同時使用 4 種以上 AI 工具，生產力反而下降、重大失誤率高出 39%，打破「工具導入越多、效率越高」的直覺。"
         }
       ]
     }
