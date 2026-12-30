@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                  <item>
+    <title>客人派AI來找客服，企業該怎麼接招</title>
+    <description><![CDATA[有通電話聽起來很平常，醫生診所的人打來問病患的保險給付。結果客服請對方報一個很基本的識別號碼，對方答錯了。  答錯號碼很常見吧？人也會看錯、唸錯。這有什麼好講的？  問題在打電話的不是人。客服外包公司 TTEC 的品管人員後來回頭檢視，才發現他們一直在跟機器人講話。  所以是反過來了。以前是公司派機器人擋客人，現在是客人這邊派 AI 去找公司？  對。像 OpenAI、Meta 這些公司的個人 A...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-30.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-30.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Wed, 30 Dec 2026 10:14:03 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-30</guid>
+  </item>
+  <item>
     <title>客人說喜歡不算數：PhonePe的教訓</title>
     <description><![CDATA[印度支付 App PhonePe 的創辦人，原本以為知道誰會用：電商 Flipkart 的購物者。結果猜錯了。  猜錯客群聽起來很傷。做支付的接上購物平台，付款的人自然就來，這推論很合理啊。  合理，可是真正熱起來的用途，是一般人互相轉帳。個人對個人的付款，重要性遠高過他們原先的預期。  等等，這裡我有疑問。轉帳也是付錢，只是用法不同，有需要講得像大轉彎嗎？  差別在使用情境。購物要等你想買東西才...
 
