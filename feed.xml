@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                                                  <item>
+                                                                                                                                                                                                                                                                                                                    <item>
+    <title>星巴克下午怎麼賺？破解離峰時段難題</title>
+    <description><![CDATA[星巴克的執行長 Brian Niccol 想在下午兩點到五點做出第二波人潮，自己卻也承認，離那個目標還有一段距離。   會這樣講，是因為他們有 65% 的生意都在中午以前。早上很旺，午餐過後就需要提神的反而是店家了。   可是我第一個反應是，早上賺得好好的，幹嘛硬要碰下午？把最強的時段顧好，不是比較省力嗎？   很多公司的確會這樣想，哪裡賺錢就加碼哪裡。但店面和設備下午還在那裡，冷清的那幾個小時，...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2026-12-31.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2026-12-31.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Thu, 31 Dec 2026 10:13:32 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2026-12-31</guid>
+  </item>
+  <item>
     <title>客人派AI來找客服，企業該怎麼接招</title>
     <description><![CDATA[有通電話聽起來很平常，醫生診所的人打來問病患的保險給付。結果客服請對方報一個很基本的識別號碼，對方答錯了。  答錯號碼很常見吧？人也會看錯、唸錯。這有什麼好講的？  問題在打電話的不是人。客服外包公司 TTEC 的品管人員後來回頭檢視，才發現他們一直在跟機器人講話。  所以是反過來了。以前是公司派機器人擋客人，現在是客人這邊派 AI 去找公司？  對。像 OpenAI、Meta 這些公司的個人 A...
 
