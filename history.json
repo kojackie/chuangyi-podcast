@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "episodes": [
+    {
+      "date": "2026年12月31日",
+      "topics": [
+        {
+          "title": "Starbucks Does 65% of Its Business Before Noon. Here’s How It Plans to Get Afternoon Customers.",
+          "keywords": [
+            "星巴克",
+            "下午時段",
+            "離峰經營",
+            "餐飲服務",
+            "來客成長"
+          ],
+          "innovationPoint": "創新點：星巴克有 65% 的生意集中在中午以前，下一步成長不只靠搶更多早晨客人，而是設法經營下午這段相對冷清的時段。"
+        }
+      ]
+    },
     {
       "date": "2026年12月30日",
       "topics": [
@@ -206,22 +222,6 @@
             "iPad"
           ],
           "innovationPoint": "創新點：80 歲、做過裁縫、不會寫程式的 The Farm 共同創辦人，在 iPad 上靠跟 Claude 對話就做出「智慧遊樂場」，讓人帶著問題從 79 位古今智者中挑最多 10 位同桌討論，AI 只是工具，主角是人生經驗與人文應用。"
-        }
-      ]
-    },
-    {
-      "date": "2026年12月17日",
-      "topics": [
-        {
-          "title": "Apple’s iPhone makers are fighting over talent in India",
-          "keywords": [
-            "iPhone供應鏈",
-            "印度製造",
-            "技術人才爭奪",
-            "產線外移",
-            "隱性知識"
-          ],
-          "innovationPoint": "創新點：製造業從中國外移時，資金和政府補助到位了，精密電子的專業人才卻無法一夜養成，iPhone 代工廠在印度得互相搶人，打破「有錢、有政策就能複製產線」的直覺。"
         }
       ]
     }
