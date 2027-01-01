@@ -30,7 +30,18 @@
     </image>
     <atom:link href="https://kojackie.github.io/chuangyi-podcast/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                      <item>
+    <title>玩具紡織廠借錢搶蓋AI機房的風險</title>
+    <description><![CDATA[去年十二月，中國的航太設備公司邁信林取消了一筆8.9億元人民幣的採購，原本要買128台運算伺服器。  取消的理由是供應商沒辦法準時交貨。我好奇的是，做航太設備的，怎麼會跑去買這麼多伺服器？  為了出租算力。AI公司需要運算資源，有人就買晶片、蓋機房，再租給他們用，像是當AI時代的房東。  而且跨進來的不只它。味精商蓮花控股、紡織業的華孚時尚、做城市環衛的僑銀，都開始做算力租賃。  等等，這裡我有疑...
+
+完整 Podcast 內容，請到 https://xiaoko.com 讀取文字版]]></description>
+    <enclosure url="https://pub-695fce5b9a7247b290c42969dd0e5fae.r2.dev/audio/episode-2027-01-01.mp3" type="audio/mpeg" length="0"/>
+    <podcast:transcript url="https://kojackie.github.io/chuangyi-podcast/transcripts/episode-2027-01-01.srt" type="application/srt"/>
+    <itunes:duration>08:00</itunes:duration>
+    <pubDate>Fri, 01 Jan 2027 10:14:31 GMT</pubDate>
+    <guid isPermaLink="false">chuangyi-2027-01-01</guid>
+  </item>
+  <item>
     <title>星巴克下午怎麼賺？破解離峰時段難題</title>
     <description><![CDATA[星巴克的執行長 Brian Niccol 想在下午兩點到五點做出第二波人潮，自己卻也承認，離那個目標還有一段距離。   會這樣講，是因為他們有 65% 的生意都在中午以前。早上很旺，午餐過後就需要提神的反而是店家了。   可是我第一個反應是，早上賺得好好的，幹嘛硬要碰下午？把最強的時段顧好，不是比較省力嗎？   很多公司的確會這樣想，哪裡賺錢就加碼哪裡。但店面和設備下午還在那裡，冷清的那幾個小時，...
 
