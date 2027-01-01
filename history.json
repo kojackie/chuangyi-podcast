@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "episodes": [
+    {
+      "date": "2027年1月1日",
+      "topics": [
+        {
+          "title": "China’s AI data center boom is drawing in non-tech companies — and debt",
+          "keywords": [
+            "中國算力熱潮",
+            "傳統產業跨界",
+            "AI資料中心",
+            "舉債投資",
+            "產能閒置"
+          ],
+          "innovationPoint": "創新點：在經濟放緩之際，中國從玩具到紡織的傳統業者竟舉債跨入 AI 算力生意，這場跨界豪賭可能換來資金浪費與閒置的硬體產能。"
+        }
+      ]
+    },
     {
       "date": "2026年12月31日",
       "topics": [
@@ -206,22 +222,6 @@
             "反常識"
           ],
           "innovationPoint": "創新點：多數人把漫長的銷售週期視為痛點，這篇文章反過來把它當成免費的產品研發期，從客戶一再猶豫、反覆提問的過程中找出產品該改進的地方。"
-        }
-      ]
-    },
-    {
-      "date": "2026年12月18日",
-      "topics": [
-        {
-          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-          "keywords": [
-            "80歲創作者",
-            "不會寫程式",
-            "智慧遊樂場",
-            "人文應用",
-            "iPad"
-          ],
-          "innovationPoint": "創新點：80 歲、做過裁縫、不會寫程式的 The Farm 共同創辦人，在 iPad 上靠跟 Claude 對話就做出「智慧遊樂場」，讓人帶著問題從 79 位古今智者中挑最多 10 位同桌討論，AI 只是工具，主角是人生經驗與人文應用。"
         }
       ]
     }
